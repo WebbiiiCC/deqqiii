@@ -1,0 +1,29 @@
+print(any) {
+    #console_print;
+}
+
+println(any) {
+    #console_print;
+    "\n">
+    #console_print;
+    #console_flush;
+}
+
+eprint(any) {
+    #console_eprint;
+}
+
+eprintln(any) {
+    #console_eprint;
+    "\n">
+    #console_eprint;
+    #console_eflush;
+}
+
+flush {
+    #console_flush;
+}
+
+eflush {
+    #console_eflush;
+}

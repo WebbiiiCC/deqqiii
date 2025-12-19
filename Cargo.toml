@@ -1,0 +1,20 @@
+[package]
+name = "deqqiii"
+version = "0.1.0"
+authors = ["Webbiii"]
+edition = "2021"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[dependencies]
+chumsky = "0.8.0"
+clap = { version = "4.0", features = ["derive"] }
+ariadne = "*"
+#inkwell = { git = "https://github.com/TheDan64/inkwell", branch = "master", features = ["llvm13-0"] }
+
+[profile.release-opt]
+inherits = "release"
+strip = true
+opt-level = "z"
+lto = true
+panic = "abort"

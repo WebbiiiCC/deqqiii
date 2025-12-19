@@ -1,0 +1,7 @@
+!(bool)(bool) {
+    if -> {
+        false>
+    } else {
+        true>
+    }
+}

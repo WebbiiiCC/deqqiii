@@ -1,0 +1,3 @@
+exit(num) {
+    #runtime_exit;
+}

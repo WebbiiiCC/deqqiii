@@ -1,0 +1,29 @@
++(num, num)(num) {
+    #math_add;
+}
+
+-(num, num)(num) {
+    #math_subtract;
+}
+
+*(num, num)(num) {
+    #math_multiply;
+}
+
+/(num, num)(num) {
+    #math_divide;
+}
+
+%(num, num)(num) {
+    #math_modulo;
+}
+
+++(num)(num) {
+    1>
+    +(->, ->)(->)
+}
+
+--(num)(num) {
+    1>
+    -(<-, ->)(->)
+}

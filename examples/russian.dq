@@ -1,0 +1,19 @@
+#LANG RU
+
+используй std::console;
+
+main {
+    истый>
+    если -> {
+        "я говорю по русски :p">
+    } иначе {
+        ":(">
+    }
+    console::println(->)
+    асдф()
+}
+
+асдф {
+    "lol">
+    console::println(->)
+}

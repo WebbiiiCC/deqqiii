@@ -1,0 +1,7 @@
+get_data_type_name(any)(str) {
+    #data_type_name;
+}
+
+is_same_type(any, any)(bool) {
+    #equals_type;
+}

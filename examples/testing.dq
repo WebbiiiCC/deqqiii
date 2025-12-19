@@ -1,0 +1,14 @@
+use std::logic;
+use std::console;
+
+main {
+    false>
+    logic::!(->)(->)
+
+    if -> {
+        "y">
+    } else {
+        "n">
+    }
+    console::println(->)
+}

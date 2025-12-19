@@ -1,0 +1,38 @@
+#LANG EN
+//Stack: [2, "hallo", -5, true, 7]
+//Stack of double-ended stacks
+/* this a comment too */
+use std::math;
+use std::console;
+use lib::user::provided::stuff as name;
+
+main {
+    "hallo">
+    <true
+    5.5>
+    0x02b7>
+    .1>
+    6>
+    //[true, "", 5, 6]
+    swap(<-, <-)/*hallo*/(<-, <-)
+    //["", true, 5, 6]
+    method(->, <-, <=, ->)(<-, _, ->)
+}
+
+//name(front)(back) return (front)(back)
+method(num, str, bool, num)(num, str, bool) {
+    multiply(<-, ->)(<-)
+
+    if => {
+
+    } else {
+        return
+    }
+}
+
+multiply(num, num) -> (num) {
+    #multiply;
+}
+
+swap(any, any)(any, any) {
+}
